@@ -1,0 +1,218 @@
+{
+  "thresholds": {
+    "PUNJAB_HEAVY_RAINFALL": {
+      "value": 100,
+      "unit": "mm/h",
+      "riskPoints": 35,
+      "description": "Heavy rainfall threshold for Punjab indicating potential flooding in plains"
+    },
+    "PUNJAB_MONSOON_EXTREME": {
+      "value": 200,
+      "unit": "mm/day",
+      "riskPoints": 50,
+      "description": "Extreme monsoon rainfall causing severe flooding in Punjab"
+    },
+    "PUNJAB_HEAT_WAVE": {
+      "value": 45,
+      "unit": "°C",
+      "riskPoints": 30,
+      "description": "Heat wave conditions typical in Punjab summer months"
+    },
+    "PUNJAB_EXTREME_HEAT": {
+      "value": 48,
+      "unit": "°C",
+      "riskPoints": 45,
+      "description": "Extreme heat conditions dangerous for outdoor activities"
+    },
+    "PUNJAB_WINTER_COLD": {
+      "value": 2,
+      "unit": "°C",
+      "riskPoints": 15,
+      "description": "Cold wave conditions affecting crops and elderly population"
+    },
+    "PUNJAB_SEVERE_COLD": {
+      "value": -2,
+      "unit": "°C",
+      "riskPoints": 25,
+      "description": "Severe cold wave damaging to agriculture and health"
+    },
+    "PUNJAB_HIGH_WIND": {
+      "value": 40,
+      "unit": "km/h",
+      "riskPoints": 25,
+      "description": "High wind speed affecting agriculture and transportation"
+    },
+    "PUNJAB_STORM_WIND": {
+      "value": 65,
+      "unit": "km/h",
+      "riskPoints": 40,
+      "description": "Storm-level winds causing structural damage"
+    },
+    "PUNJAB_LOW_PRESSURE": {
+      "value": 990,
+      "unit": "hPa",
+      "riskPoints": 20,
+      "description": "Low pressure system indicating potential weather disturbance"
+    },
+    "PUNJAB_DUST_STORM_CONDITION": {
+      "value": 85,
+      "unit": "%",
+      "riskPoints": 15,
+      "description": "High humidity with low pressure creating dust storm conditions"
+    },
+    "PUNJAB_CROP_DAMAGE_WIND": {
+      "value": 30,
+      "unit": "km/h",
+      "riskPoints": 20,
+      "description": "Wind speed causing damage to standing crops (wheat, rice, cotton)"
+    },
+    "PUNJAB_HAIL_THREAT_TEMP": {
+      "value": 35,
+      "unit": "°C",
+      "riskPoints": 25,
+      "description": "Temperature conditions conducive to hailstorm formation"
+    },
+    "PUNJAB_HEAT_INDEX": {
+      "value": 50,
+      "unit": "°C",
+      "riskPoints": 35,
+      "description": "Dangerous heat index for outdoor work in Punjab"
+    },
+    "PUNJAB_EXTREME_HEAT_INDEX": {
+      "value": 55,
+      "unit": "°C", 
+      "riskPoints": 50,
+      "description": "Extremely dangerous heat index - heat stroke risk"
+    },
+    "PUNJAB_WIND_CHILL": {
+      "value": -5,
+      "unit": "°C",
+      "riskPoints": 20,
+      "description": "Dangerous wind chill for outdoor activities"
+    },
+    "PUNJAB_LOW_VISIBILITY": {
+      "value": 1,
+      "unit": "km",
+      "riskPoints": 30,
+      "description": "Poor visibility due to fog or dust storms affecting transportation"
+    },
+    "PUNJAB_SEVERE_DUST_STORM": {
+      "value": 0.5,
+      "unit": "km",
+      "riskPoints": 45,
+      "description": "Severe dust storm with extremely poor visibility"
+    },
+    "PUNJAB_THUNDERSTORM_RISK": {
+      "value": 70,
+      "unit": "%",
+      "riskPoints": 30,
+      "description": "High probability of thunderstorms with lightning risk"
+    },
+    "PUNJAB_HAIL_RISK_CLOUD": {
+      "value": 80,
+      "unit": "%",
+      "riskPoints": 25,
+      "description": "Heavy cloud cover indicating potential hail formation"
+    },
+    "PUNJAB_UV_EXTREME": {
+      "value": 8,
+      "unit": "UV Index",
+      "riskPoints": 15,
+      "description": "Extreme UV radiation requiring protection"
+    },
+    "PUNJAB_FROST_RISK": {
+      "value": 3,
+      "unit": "°C",
+      "riskPoints": 20,
+      "description": "Temperature indicating frost risk for crops"
+    },
+    "PUNJAB_DEWPOINT_HIGH": {
+      "value": 25,
+      "unit": "°C",
+      "riskPoints": 15,
+      "description": "High dew point indicating oppressive humidity"
+    }
+  },
+  "riskLevels": {
+    "LOW": {
+      "min": 0,
+      "max": 25,
+      "label": "Low Risk",
+      "color": "#28a745",
+      "description": "Weather conditions are normal for Punjab with minimal risk"
+    },
+    "MODERATE": {
+      "min": 26,
+      "max": 50,
+      "label": "Moderate Risk",
+      "color": "#ffc107",
+      "description": "Weather conditions require attention, especially for agriculture"
+    },
+    "HIGH": {
+      "min": 51,
+      "max": 75,
+      "label": "High Risk",
+      "color": "#fd7e14",
+      "description": "Weather conditions pose significant risk to crops and daily activities"
+    },
+    "SEVERE": {
+      "min": 76,
+      "max": 100,
+      "label": "Severe Risk",
+      "color": "#dc3545",
+      "description": "Dangerous weather conditions, agricultural alerts in effect"
+    },
+    "EXTREME": {
+      "min": 101,
+      "max": 999,
+      "label": "Extreme Risk",
+      "color": "#6f42c1",
+      "description": "Extremely dangerous conditions, emergency protocols for Punjab region"
+    }
+  },
+  "punjabCities": [
+    "Chandigarh",
+    "Ludhiana",
+    "Amritsar",
+    "Jalandhar",
+    "Patiala",
+    "Bathinda",
+    "Mohali",
+    "Hoshiarpur",
+    "Batala",
+    "Pathankot",
+    "Moga",
+    "Abohar",
+    "Malerkotla",
+    "Khanna",
+    "Phagwara",
+    "Muktsar",
+    "Barnala",
+    "Rajpura",
+    "Firozpur",
+    "Kapurthala"
+  ],
+  "punjabDistricts": [
+    "Amritsar",
+    "Barnala",
+    "Bathinda",
+    "Faridkot",
+    "Fatehgarh Sahib",
+    "Fazilka",
+    "Firozpur",
+    "Gurdaspur",
+    "Hoshiarpur",
+    "Jalandhar",
+    "Kapurthala",
+    "Ludhiana",
+    "Mansa",
+    "Moga",
+    "Muktsar",
+    "Nawanshahr",
+    "Pathankot",
+    "Patiala",
+    "Rupnagar",
+    "Sangrur",
+    "Tarn Taran"
+  ]
+}
